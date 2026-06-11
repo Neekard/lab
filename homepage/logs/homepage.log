@@ -1,0 +1,8 @@
+[2026-06-10T14:24:07.892Z] info: kubernetes.yaml was copied to the config folder
+[2026-06-10T15:00:26.749Z] info: docker.yaml was copied to the config folder
+[2026-06-10T15:00:26.764Z] info: services.yaml was copied to the config folder
+[2026-06-10T15:00:27.065Z] info: bookmarks.yaml was copied to the config folder
+[2026-06-10T15:00:27.095Z] info: proxmox.yaml was copied to the config folder
+[2026-06-10T15:00:27.351Z] info: widgets.yaml was copied to the config folder
+[2026-06-10T15:00:27.362Z] info: custom.css was copied to the config folder
+[2026-06-10T15:00:27.371Z] info: custom.js was copied to the config folder

@@ -1,0 +1,4 @@
+npm/data/
+npm/letsencrypt/
+*-key.pem
+.env
